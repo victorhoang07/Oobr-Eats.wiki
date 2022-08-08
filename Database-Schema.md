@@ -31,7 +31,7 @@
 `description` | text | not null
 `menu_id` | integer | not null, indexed, unique
 `rating` | float | 
-`pricing_rating` | string | 
+`pricing_rating` | integer | 
 `hours` | string | not null
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
