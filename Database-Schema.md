@@ -90,6 +90,7 @@
 | ----------- | ----------- | -----------
 `id` | integer | not null | primary key
 `menu_item_id` | integer | not null, indexed
+`transaction_id` | integer | not null, indexed
 `quantity` | integer | not null
 `item_price` | float | not null
 `total` | float | not null
