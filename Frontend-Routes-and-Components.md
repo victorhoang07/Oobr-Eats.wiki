@@ -3,8 +3,8 @@
 
 * `/`
   * `Splash`
-+`/login`
-  +`LoginForm`
++ `/login`
+  + `LoginForm`
 +`/signup`
   +`SignupForm`
 +`/main`
