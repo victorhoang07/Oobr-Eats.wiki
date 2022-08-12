@@ -65,7 +65,7 @@
 `item_name` | string | not null
 `item_price` | float | not null
 `description` | text | 
-`menu_id` | integer | | not null, indexed, foreign key
+`menu_id` | integer | not null, indexed, foreign key
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
