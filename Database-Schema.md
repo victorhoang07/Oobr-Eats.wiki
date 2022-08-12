@@ -48,7 +48,7 @@
 | **column name** | **data type** | **details** 
 | ----------- | ----------- | -----------
 `id` | integer | not null, primary key
-`restaurant_id` | integer | | not null, indexed, unique, foreign key
+`restaurant_id` | integer | not null, indexed, unique, foreign key
 `restaurant_name` | string | not null
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
