@@ -1,6 +1,6 @@
 Welcome to the Oobr-Eats wiki!
 
-[Oobr Eats]()
+Live link: [Oobr Eats]()
 
 # Oobr Eats Design Documents
 
