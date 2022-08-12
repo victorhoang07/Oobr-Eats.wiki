@@ -95,13 +95,13 @@
         }
     },
     ui: {
-        loading: true/false,
-        modal: true/false
+       loading: true/false,
+       modal: true/false
+    },
+    errors: {
+       login: ["Incorrect username/password combination"],
   },
-  errors: {
-        login: ["Incorrect username/password combination"],
-  },
-  session: { currentUserId: 1 }
+    session: { currentUserId: 1 }
 }
 
 ```
