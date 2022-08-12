@@ -6,17 +6,17 @@
     entities: {
         users: {
             1: {id: 1,
-            first_name: "Victor",
-            last_name: "Hoang",
+            firstName: "Victor",
+            lastName: "Hoang",
             email: "vikterhoang@gmail.com",
-            phone_number: 9172082833
+            phoneNumber: 9172082833
             },
             2: {
                 id: 2,
-                first_name: "Deborah",
-                last_name: "Wei",
+                firstName: "Deborah",
+                lastName: "Wei",
                 email: "deborah@gmail.com",
-                phone_number: 1234567890
+                phoneNumber: 1234567890
             }
         },
         restaurants: {
@@ -26,7 +26,7 @@
                 address: "680 Avenue of Americas, New York, NY 10010",
                 description: "",
                 rating: 4.3,
-                pricing_rating: 1,
+                pricingRating: 1,
                 hours: "10:45 AM - 9:30 PM"
             },
             2: {
@@ -35,60 +35,60 @@
                 address: "934 8th Avenue, New York, NY 10019",
                 description: "",
                 rating: 4.5,
-                pricing_rating: 1,
+                pricingRating: 1,
                 hours: "10:00 AM - 11:59 PM"
             }
         },
         menus: {
             1: {
                 id: 1,
-                restaurant_name: "Chipotle Mexican Grill",
-                restaurant_id: 1,
+                restaurantName: "Chipotle Mexican Grill",
+                restaurantId: 1
             },
             2: {
                 id: 2,
-                restaurant_name: "Popeye's",
-                restaurant_id: 2,
+                restaurantName: "Popeye's",
+                restaurantId: 2
             }
         },
-        menu_items: {
+        menuItems: {
             1: {
                 id: 1,
-                item_name: "Spicy Chicken Sandwich Combo"
-                item_price: 12.99
+                itemName: "Spicy Chicken Sandwich Combo",
+                itemPrice: 12.99,
                 description: "",
-                menu_id: 2
-            }
+                menuId: 2
+            },
             2: {
                 id: 2,
-                item_name: "Regular Cajun Fries"
-                item_price: 4.99
+                itemName: "Regular Cajun Fries",
+                itemPrice: 4.99,
                 description: "",
-                menu_id: 2
+                menuId: 2
             }
         },
         transactions: {
             1: {
                 id: 1,
-                user_id: 1
+                userId: 1,
                 total: 4.99
             }
         },
-        transaction_items: {
+        transactionItems: {
             1: {
                 id: 1,
-                transaction_id: 1,
-                menu_item_id: 2,
+                transactionId: 1,
+                menuItemId: 2,
                 quantity: 1,
-                item_price: 4.99,
+                itemPrice: 4.99,
                 total: 4.99
             }
         },
         reviews: {
             1: {
                 id: 1,
-                user_id: 1,
-                restaurant_id: 2,
+                userId: 1,
+                restaurantId: 2,
                 description: "I love their chicken, so good!",
                 rating: 5
             }
