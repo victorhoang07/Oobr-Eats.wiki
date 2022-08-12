@@ -1,10 +1,10 @@
 # Database Schema
 
-## Users
+## `users`
 
 | **column name** | **data type** | **details** 
 | ----------- | ----------- | -----------
-`id` | integer | not null | primary key
+`id` | integer | not null, primary key
 `first_name` | string | not null
 `last_name` | string | not null
 `email` | string | not null, indexed, unique
@@ -21,15 +21,15 @@
 + has_many `:transactions`
 
 
-## Restaurants
+## `restaurants`
 
 | **column name** | **data type** | **details** 
 | ----------- | ----------- | -----------
-`id` | integer | not null | primary key
+`id` | integer | not null, primary key
 `name` | string | not null | not null, indexed, unique 
 `address` | string | not null, indexed, unique
 `description` | text | not null
-`menu_id` | integer | not null, indexed, unique
+`menu_id` | integer | not null, indexed, foreign key
 `rating` | float | 
 `pricing_rating` | integer | 
 `hours` | string | not null
@@ -43,12 +43,12 @@
 + has_many `:menu_items`
 + has_many `:reviews`
 
-## Menu
+## `menu`
 
 | **column name** | **data type** | **details** 
 | ----------- | ----------- | -----------
-`id` | integer | not null | primary key
-`restaurant_id` | integer | | not null, indexed, unique
+`id` | integer | not null, primary key
+`restaurant_id` | integer | | not null, indexed, unique, foreign key
 `restaurant_name` | string | not null
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
@@ -57,26 +57,26 @@
 + belongs_to `:restaurant`
 + has_many `:menu_item`
 
-## Menu Items
+## `menu_items`
 
 | **column name** | **data type** | **details** 
 | ----------- | ----------- | -----------
-`id` | integer | not null | primary key
+`id` | integer | not null, primary key
 `item_name` | string | not null
 `item_price` | float | not null
 `description` | text | 
-`menu_id` | integer | | not null, indexed
+`menu_id` | integer | | not null, indexed, foreign key
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
 + belongs_to `:menu`
 
-## Transactions
+## `transactions`
 
 | **column name** | **data type** | **details** 
 | ----------- | ----------- | -----------
-`id` | integer | not null | primary key
-`user_id` | integer | not null, indexed
+`id` | integer | not null primary key
+`user_id` | integer | not null, indexed, foreign key
 `total` | float | not null
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
@@ -85,13 +85,13 @@
 + belongs_to `:user`
 + has_many `:transaction_items`
 
-## Transaction Items
+## `transaction_items`
 
 | **column name** | **data type** | **details** 
 | ----------- | ----------- | -----------
-`id` | integer | not null | primary key
-`menu_item_id` | integer | not null, indexed
-`transaction_id` | integer | not null, indexed
+`id` | integer | not null, primary key
+`menu_item_id` | integer | not null, indexed, foreign key
+`transaction_id` | integer | not null, indexed, foreign key
 `quantity` | integer | not null
 `item_price` | float | not null
 `total` | float | not null
@@ -101,13 +101,13 @@
 
 + belongs_to `:transaction`
 
-## Reviews
+## `reviews`
 
 | **column name** | **data type** | **details** 
-| ----------- | ----------- | -----------
-`id` | integer | not null | primary key
-`user_id` | integer | not null, indexed
-`restaurant_id` | integer | not null
+| ----------- | ----------- | -----------|
+`id` | integer | not null, primary key
+`user_id` | integer | not null, indexed, foreign key
+`restaurant_id` | integer | not null, indexed, foreign key
 `description` | text | not null
 `rating` | string | not null
 `created_at` | datetime | not null
