@@ -17,7 +17,7 @@ Oobr Eats, an Uber Eats clone, is an online food ordering and delivery platform.
 
 ## 4. Reviews CRUD ( August 17, 2022, 2 Days)
 
-+ Logged in Users can add, update, and remove reviews of businesses.
++ Logged in Users can add reviews of businesses.
 + Users will be able to see reviews of businesses.
 
 ## 5. Google Maps (August 19, 2022. 2 Days)
